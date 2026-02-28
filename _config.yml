@@ -1,0 +1,5 @@
+title: NutriSmart Legal
+description: NutriSmart - Macros tracker legal documents
+markdown: kramdown
+kramdown:
+  input: GFM

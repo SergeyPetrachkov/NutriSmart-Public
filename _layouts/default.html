@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title }} | {{ site.title }}</title>
+    <meta name="description" content="{{ site.description }}">
+    <link rel="stylesheet" href="{{ '/assets/styles.css' | relative_url }}">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="{{ '/' | relative_url }}">NutriSmart Legal</a>
+      <nav aria-label="Legal documents">
+        <ul class="nav-list">
+          <li><a href="{{ '/privacy-policy/' | relative_url }}">Privacy Policy</a></li>
+          <li><a href="{{ '/eula/' | relative_url }}">EULA</a></li>
+          <li><a href="{{ '/terms-of-service/' | relative_url }}">Terms of Service</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <p>NutriSmart - Macros tracker</p>
+    </footer>
+  </body>
+</html>
