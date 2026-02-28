@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title }} | {{ site.title }}</title>
+    <meta name="description" content="{{ site.description }}">
+    <link rel="stylesheet" href="{{ '/assets/styles.css' | relative_url }}">
+  </head>
+  <body>
+    <header class="site-header-wrap">
+      <div class="site-header">
+        <a class="brand" href="index.html">NutriSmart Legal</a>
+        <nav aria-label="Legal documents">
+          <ul class="nav-list">
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="eula.html">EULA</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="container">
+        {{ content }}
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>NutriSmart - Macros tracker</p>
+      <p>
+        App Store:
+        <a href="https://apps.apple.com/nl/app/nutrismart-macros-tracker/id6757466823">NutriSmart</a>
+      </p>
+    </footer>
+  </body>
+</html>

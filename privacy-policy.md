@@ -1,3 +1,9 @@
+---
+layout: default
+title: Privacy Policy
+permalink: /privacy-policy.html
+---
+
 # NutriSmart – Privacy Policy
 
 **Last updated:** 2026-01-23

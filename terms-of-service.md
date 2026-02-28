@@ -1,3 +1,9 @@
+---
+layout: default
+title: Terms of Service
+permalink: /terms-of-service.html
+---
+
 # NutriSmart – Terms of Service
 
 **Last updated:** 2026-01-23
