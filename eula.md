@@ -1,7 +1,7 @@
 ---
 layout: default
 title: End User License Agreement (EULA)
-permalink: /eula/
+permalink: /eula.html
 ---
 
 # NutriSmart – End User License Agreement (EULA)
