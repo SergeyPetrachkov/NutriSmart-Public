@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <link rel="icon" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./assets/legal.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./">
+        <img src="./assets/app-icon.png" width="40" height="40" alt="">
+        NutriSmart
+      </a>
+      <nav aria-label="Legal documents">
+        <a href="./privacy-policy.html"{% if page.name == 'privacy-policy.md' %} aria-current="page"{% endif %}>Privacy Policy</a>
+        <a href="./eula.html"{% if page.name == 'eula.md' %} aria-current="page"{% endif %}>EULA</a>
+        <a href="./terms-of-service.html"{% if page.name == 'terms-of-service.md' %} aria-current="page"{% endif %}>Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    {% if page.home %}
+      {{ content }}
+    {% else %}
+      <a class="back" href="./">← All documents</a>
+      <div class="reader">
+        <details hidden open>
+          <summary>On this page</summary>
+          <nav aria-label="Document sections"></nav>
+        </details>
+        <article>{{ content }}</article>
+      </div>
+      <script>
+        const contents = document.querySelector('details');
+        const sections = document.querySelectorAll('article h2[id]');
+        for (const section of sections) {
+          const link = document.createElement('a');
+          link.href = '#' + section.id;
+          link.textContent = section.textContent;
+          contents.querySelector('nav').append(link);
+        }
+        contents.open = matchMedia('(min-width: 900px)').matches;
+        contents.hidden = !sections.length;
+      </script>
+    {% endif %}
+  </main>
+  <footer class="wrap">
+    <span>NutriSmart</span>
+    {% unless page.home %}<a href="#top">Back to top ↑</a>{% endunless %}
+  </footer>
+</body>
+</html>
