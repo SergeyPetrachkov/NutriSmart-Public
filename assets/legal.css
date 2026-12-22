@@ -106,3 +106,4 @@ hr { border: 0; border-top: 1px solid #dbe3da; margin: 32px 0; }
   body { background: white; color: black; font-size: 11pt; }
   h2, h3 { break-after: avoid; }
 }
+.brand img { border-radius: 23%; }
