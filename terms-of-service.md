@@ -1,3 +1,8 @@
+---
+layout: default
+title: NutriSmart – Terms of Service
+---
+
 # NutriSmart – Terms of Service
 
 **Last updated:** 2026-01-23

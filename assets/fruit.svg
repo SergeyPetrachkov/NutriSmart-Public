@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <ellipse cx="204" cy="229" rx="170" ry="12" fill="#badccc"/>
+  <path fill="#388459" d="M146 201Q57 203 29 92Q122 96 146 201"/>
+  <path fill="#145744" d="M143 194Q69 120 102 37Q171 86 143 194M265 210Q286 105 389 101Q363 203 265 210"/>
+  <path fill="none" stroke="#90c77b" stroke-width="3" d="M141 192 110 68M131 186 52 115M290 178 365 115"/>
+  <g transform="rotate(13 222 146)">
+    <path d="M222 70Q217 42 233 13" fill="none" stroke="#613e26" stroke-width="8" stroke-linecap="round"/>
+    <path fill="#288052" d="M222 51Q166 56 151 11Q204 5 222 51"/>
+    <path fill="#b3d94b" d="M222 51C178 51 185 100 149 137C104 190 156 235 220 230C298 230 333 179 289 135C257 103 265 51 222 51"/>
+    <path fill="#d5ef76" d="M222 51C178 51 185 100 149 137C119 172 137 206 168 216C247 199 256 84 222 51"/>
+    <path d="M199 101Q204 78 213 76" fill="none" stroke="#f4ffbe" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(128 169) rotate(-17)">
+    <circle r="69" fill="#f58934"/>
+    <circle r="62" fill="#fff1cd"/>
+    <path id="slice" fill="#ffb331" d="M-2-9Q0-3 3-9L20-47Q22-52 15-54Q0-58-15-54Q-22-52-20-47Z"/>
+    <use href="#slice" transform="rotate(45)"/>
+    <use href="#slice" transform="rotate(90)"/>
+    <use href="#slice" transform="rotate(135)"/>
+    <use href="#slice" transform="rotate(180)"/>
+    <use href="#slice" transform="rotate(225)"/>
+    <use href="#slice" transform="rotate(270)"/>
+    <use href="#slice" transform="rotate(315)"/>
+  </g>
+  <g id="berry">
+    <circle cx="296" cy="200" r="32" fill="#505298"/>
+    <path fill="#2b3064" d="m306 172 4 9 10 1-7 7 3 10-10-6-10 5 3-10-7-7 10-1Z"/>
+  </g>
+  <use href="#berry" transform="translate(119 80) scale(.7)"/>
+  <use href="#berry" transform="translate(159 -57) rotate(37) scale(.8)"/>
+</svg>

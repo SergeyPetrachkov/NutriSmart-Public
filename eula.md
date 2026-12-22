@@ -1,3 +1,8 @@
+---
+layout: default
+title: NutriSmart – End User License Agreement (EULA)
+---
+
 # NutriSmart – End User License Agreement (EULA)
 
 **Last updated:** 2026-01-23
